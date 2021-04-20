@@ -8,6 +8,9 @@ This system was created for XenForo 2.1. It is not functional on XenForo 1.0 and
 You can check somes informations about Whitelisting System on our Wiki !
 
 [Install and Configure](https://github.com/JasonA3/Whitelisting-System/wiki/Install-and-Configure-the-system)
+
 [How to find the forumid manually ?](https://github.com/JasonA3/Whitelisting-System/wiki/How-to-find-the-forumid-manually-%3F)
+
 [How to find the group id on XenForo ?](https://github.com/JasonA3/Whitelisting-System/wiki/How-to-find-the-group-id-on-XenForo-%3F)
+
 [How to create a CRON job ?](https://github.com/JasonA3/Whitelisting-System/wiki/How-to-create-a-CRON-job-%3F)
